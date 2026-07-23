@@ -74,7 +74,7 @@ export default defineConfig([
 
 # internship-tracker-frontend
 
-The frontend for the COMP208 internship tracker group project
+The frontend for the internship tracker. Originally built as a COMP208 group project (completed May 2026); now maintained and developed solo by Dan Murphy.
 
 Responsible for:
 
